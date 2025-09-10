@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>IT Solutions — Software & Digital Services</title>
+  <meta name="description" content="IT Solutions - Web, Mobile, Cloud, Design & Consultancy (Pakistan)" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header" role="banner">
+    <div class="container topbar">
+      <div class="brand">
+        <img src="./Monogram-IT-Logo-Design-by-Greenlines-Studios.jpg" alt="IT Solutions logo" class="logo-img" id="logo">
+        <div>
+          <h1 class="brand-title">IT Solutions</h1>
+          <div class="muted small">Software • Mobile • Cloud</div>
+        </div>
+      </div>
+
+      <button id="themeToggle" aria-label="Toggle dark theme" title="Toggle theme">🌙</button>
+
+      <nav id="mainNav" class="main-nav" aria-label="Main navigation">
+        <a href="#hero">Home</a>
+        <a href="#services">Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#team">Team</a>
+        <a href="#blog">Blog</a>
+        <a href="#contact">Contact</a>
+        <a class="cta" href="#contact">Get Quote</a>
+      </nav>
+
+      <button class="mobile-toggle" aria-expanded="false" aria-controls="mainNav" id="mobileToggle">☰</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section id="hero" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-left">
+          <h2 id="typedHeadline" class="hero-headline">We Build <span class="typed"></span></h2>
+          <p class="lead">Fast, Secure, and Scalable Web & Mobile Applications  From Prototype to Production.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#contact">Get a Quote</a>
+            <a class="btn btn-outline" href="#portfolio">Our Work</a>
+          </div>
+
+          <div class="stat-row">
+            <div class="stat"><h3 class="count" data-target="120">0</h3><p class="muted">Projects Delivered</p></div>
+            <div class="stat"><h3 class="count" data-target="50">0</h3><p class="muted">Clients</p></div>
+            <div class="stat"><h3 class="count" data-target="8">0</h3><p class="muted">Years Experience</p></div>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="hero-card">
+            <h4>Why choose us?</h4>
+            <p class="muted">Fast delivery • Secure code • Clear communication • Post-launch support</p>
+            <hr>
+            <div class="inline">
+              <img src="./photo-1461749280684-dccba630e2f6.jpeg" alt="consult" class="small-icon">
+              <div>
+                <div class="strong">Free consultation</div>
+                <div class="muted small">Schedule a quick call  no obligation</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="trusted">
+            <span class="muted small">Trusted by</span>
+            <div class="logos">
+              <img src="./clint1.webp" alt="client1">
+              <img src="./clint2.jpg" alt="client2">
+              <img src="./client-3.jpg" alt="client3">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="section">
+      <div class="container">
+        <h3 class="center">Our Services</h3>
+        <p class="center muted intro">Product engineering — Web, Mobile, Cloud, UI/UX, DevOps & Consultancy.</p>
+
+        <div class="service-grid">
+          <article class="service-card"><div class="icon">🖥️</div><h4>Web Development</h4><p>Responsive, accessible & SEO-friendly web apps.</p></article>
+          <article class="service-card"><div class="icon">📱</div><h4>Mobile Apps</h4><p>Native & cross-platform apps with smooth UI.</p></article>
+          <article class="service-card"><div class="icon">🎨</div><h4>UI / UX Design</h4><p>Design systems & prototypes that speed delivery.</p></article>
+          <article class="service-card"><div class="icon">☁️</div><h4>Cloud & DevOps</h4><p>CI/CD, infra-as-code and cost optimization.</p></article>
+          <article class="service-card"><div class="icon">📊</div><h4>Data & Analytics</h4><p>Dashboards, ETL and actionable insights.</p></article>
+          <article class="service-card"><div class="icon">💼</div><h4>IT Consultancy</h4><p>Architecture reviews & delivery planning.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section id="portfolio" class="section">
+      <div class="container">
+        <h3 class="center">Portfolio</h3>
+        <p class="center muted intro">Selected projects — click to view details.</p>
+
+        <div class="filters" role="toolbar" aria-label="Portfolio filters">
+          <button class="active" data-filter="all">All</button>
+          <button data-filter="web">Web</button>
+          <button data-filter="mobile">Mobile</button>
+          <button data-filter="design">Design</button>
+        </div>
+
+        <div id="projects" class="projects" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- PRICING (simple) -->
+    <section id="pricing" class="section">
+      <div class="container">
+        <h3 class="center">Pricing</h3>
+        <div class="pricing-grid">
+          <div class="price-card"><h4>Starter</h4><p class="price">Rs 10,000</p><ul><li>Basic Website</li><li>3 Pages</li></ul></div>
+          <div class="price-card featured"><h4>Pro</h4><p class="price">Rs 40,000</p><ul><li>Web App</li><li>API Integration</li></ul></div>
+          <div class="price-card"><h4>Enterprise</h4><p class="price">Custom</p><ul><li>Dedicated Team</li><li>SLAs & Security</li></ul></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TEAM -->
+    <section id="team" class="section">
+      <div class="container">
+        <h3 class="center">Team</h3>
+        <div id="teamGrid" class="team-grid"></div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="testimonials" class="section dark">
+      <div class="container">
+        <h3 class="center">What clients say</h3>
+        <div class="test-grid" id="testGrid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- BLOG -->
+    <section id="blog" class="section">
+      <div class="container">
+        <h3 class="center">Latest Articles</h3>
+        <div id="blogList" class="blog-list"></div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h3 class="center">Contact Us</h3>
+        <div class="contact-grid">
+          <div class="contact-card">
+            <h4>Get in touch</h4>
+            <p class="muted">Email: <a href="mailto:Fardeenalioffical01@gmail.com">Fardeenalioffical01@gmail.com</a> | Phone: +92 3447202130</p>
+            <p><strong>Office</strong><br><span class="muted">Karachi, Pakistan</span></p>
+          </div>
+
+          <form class="contact-card" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="col"><input id="name" name="name" placeholder="Your name" required></div>
+              <div class="col"><input id="email" name="email" type="email" placeholder="Email address" required></div>
+            </div>
+            <div style="margin-top:12px"><input id="subject" name="subject" placeholder="Subject" required></div>
+            <div style="margin-top:12px"><textarea id="message" name="message" placeholder="Message" required></textarea></div>
+
+            <div class="contact-actions">
+              <button type="submit" class="btn btn-primary">Send Message</button>
+              <button type="reset" class="btn">Reset</button>
+            </div>
+
+            <div id="formStatus" class="form-status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>IT Solutions</h4>
+        <p class="muted">Building software & teams since 2017.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="links-list"><li><a href="#services">Services</a></li><li><a href="#portfolio">Portfolio</a></li></ul>
+      </div>
+      <div>
+        <h4>Social</h4>
+        <div class="socials"><a href="#" aria-label="Twitter">Twitter</a> <a href="#" aria-label="LinkedIn">LinkedIn</a></div>
+      </div>
+    </div>
+    <div class="container copyright">© 2025 IT Solutions — All rights reserved</div>
+  </footer>
+
+  <!-- Lightbox modal -->
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <button class="lb-close" aria-label="Close">✕</button>
+    <div class="lb-content" role="dialog" aria-modal="true"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
