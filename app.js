@@ -119,9 +119,9 @@ const sampleTests = [
 ];
 
 const samplePosts = [
-  { title:'Scaling Node Apps', img:'images/post1.jpg', desc:'Tips to keep Node.js apps reliable.' },
-  { title:'Design Systems 101', img:'images/post2.jpg', desc:'How a design system speeds development.' },
-  { title:'Effective CI/CD', img:'images/post3.jpg', desc:'Automating deployments safely.' }
+  { title:'Scaling Node Apps', desc:'Tips to keep Node.js apps reliable.' },
+  { title:'Design Systems 101', desc:'How a design system speeds development.' },
+  { title:'Effective CI/CD', desc:'Automating deployments safely.' }
 ];
 
 /* -----------------------
